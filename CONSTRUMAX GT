@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<HTML>
+	<head>
+		<title>CONSTRUMAXGT</title>
+	<head>
+
+	<body>
+		<h1>BIENVENIDOS<h1>
+	</body>
+</HTML<
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construmax GT</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+header {
+  background: url("fondo.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 60px 20px;
+  color: white;
+  text-align: center;
+}
+
+.header-content {
+  display: flex;
+  align-items: title below;     /* Centra verticalmente logo y texto */
+  justify-content: center; /* Centra todo en el header */
+  gap: 30px;               /* Espacio entre logo y texto */
+  background: rgba(0,0,0,0.5); /* Fondo oscuro para legibilidad */
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.logo {
+  width: 100px;   /* Ajusta tamaño del logo */
+  border-radius: 10px;
+}
+
+.textos {
+  display: flex;
+  flex-direction: column; /* Coloca título arriba y subtítulo abajo */
+  justify-content: BELOW TITLE;
+  align-items: center;    /* Centra todo en el eje horizontal */
+}
+
+.textos h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+.textos p {
+  margin: 10px 0 0;
+  font-size: 1.2em;
+}
+header h1, header p {
+  background: rgba(0, 0, 0, 0.5); /* Filtro oscuro para que el texto se lea bien */
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+    nav {
+      background: #004080;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 0.5px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    .btn {
+      background: #0066cc;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    .btn:hover {
+      background: #004080;
+    }
+  </style>
+</head>
+<body>
+  <header>
+<img src="logo.png" alt="Mi Logo" width="150">
+    <h1>Bienvenido a CONSTRUMAX GT</h1>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#Nuestros-productos">Nuestros productos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Inicio</h2>
+    <p>Somos tu socio de confianza en materiales para construcción en Retalhuleu. Desde hierro estructural hasta acabados especializados, ofrecemos productos de alta calidad para obras sólidas, seguras y visualmente atractivas.</p>
+    <button class="btn" onclick="saludo()">Haz clic aquí</button>
+  </section>
+
+  <section id="Nuestros-productos">
+    <h2>Nuestros productos</h2>
+    <p>Cemento, hierro, block, arena, piedrín, piedra, selecto y mucho más.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>📧 Correo: <a href="mailto:gtconstrumax@gmail.com">gtconstrumax@gmail.com</a></p>
+    <p>📱 Teléfono: +502 3606 2206</p>
+    <p>📍 Dirección:Km. 192 Col. Sta. Elena, El Asintal, Retalhuleu</p>
+  </section>
+
+
+
+  <script>
+    function saludo() {
+      alert("¡Tu ferreteria de confianza, desde la base hasta el techo.!");
+    }
+  </script>
+</body>
+</html>
